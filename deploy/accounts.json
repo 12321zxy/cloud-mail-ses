@@ -170,5 +170,9 @@
   {
     "environment": "us21",
     "name": "cm-trimatchinv-com"
+  },
+  {
+    "environment": "us66",
+    "name": "cm-primeprixcap-com"
   }
 ]
