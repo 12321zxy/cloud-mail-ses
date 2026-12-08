@@ -152,10 +152,6 @@
     "name": "cm-xxvpn-app"
   },
   {
-    "environment": "us47",
-    "name": "cm-apexelitepro-com"
-  },
-  {
     "environment": "ar4",
     "name": "cm-scultralcap-com"
   },
@@ -174,5 +170,9 @@
   {
     "environment": "us66",
     "name": "cm-primeprixcap-com"
+  },
+  {
+    "environment": "us47",
+    "name": "cm-apxinvweb-com"
   }
 ]
