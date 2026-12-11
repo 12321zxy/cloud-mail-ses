@@ -170,5 +170,9 @@
   {
     "environment": "us47",
     "name": "cm-apxinvweb-com"
+  },
+  {
+    "environment": "cf-account--edwardjonesac.com",
+    "name": "cm-edwardjonesac-com"
   }
 ]
