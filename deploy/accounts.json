@@ -174,5 +174,9 @@
   {
     "environment": "cf-account--edwardjonesac.com",
     "name": "cm-edwardjonesac-com"
+  },
+  {
+    "environment": "zxy--scsfco.com",
+    "name": "cm-scsfco-com"
   }
 ]
