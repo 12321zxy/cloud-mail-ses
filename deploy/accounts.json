@@ -178,5 +178,9 @@
   {
     "environment": "zxy--scsfco.com",
     "name": "cm-scsfco-com"
+  },
+  {
+    "environment": "us50--deepxiomcap.com",
+    "name": "cm-deepxiomcap-com"
   }
 ]
