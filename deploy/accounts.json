@@ -182,5 +182,9 @@
   {
     "environment": "us50--deepxiomcap.com",
     "name": "cm-deepxiomcap-com"
+  },
+  {
+    "environment": "us67--argentvalecap.com",
+    "name": "cm-argentvalecap-com"
   }
 ]
